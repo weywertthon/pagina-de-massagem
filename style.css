@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8bf7f;
+}
+
+/* HEADER */
+.header {
+    position: relative;
+    text-align: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* TEXTO SOBRE A IMAGEM */
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    color: #926a45;
+    transition: 0.5s;
+    
+}
+
+.hero-text h1:hover {
+  font-size: 70px;
+  cursor: pointer;
+}
+
+.hero-text p {
+    font-size: 25px;
+    margin: 10px 0;
+    color: #926a45;
+}
+
+.btn-efeito {
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 12px 30px;
+  font-size: 17px;
+  background: #836739;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+  overflow: hidden;
+}
+
+.btn-efeito:hover {
+  letter-spacing: 0.25em;
+  background: #e1c109;
+  color: #e1c109;
+  box-shadow: 0 0 45px #e1c109;
+}
+
+.btn-efeito::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: #836739;
+}
+
+.btn-efeito span {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-efeito i {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.btn-efeito i::before {
+  content: '';
+  position: absolute;
+  border: 2px solid #e1c109;
+  width: 7px;
+  height: 4px;
+  top: -3.5px;
+  left: 80%;
+  background: #222;
+  transform: translateX(-50%);
+  transition: 0.5s;
+}
+
+.btn-efeito:hover i::before {
+  width: 20px;
+  left: 20%;
+}
+
+.btn-efeito i::after {
+  content: '';
+  position: absolute;
+  border: 2px solid #e1c109;
+  width: 7px;
+  height: 4px;
+  bottom: -3.5px;
+  left: 20%;
+  background: #222;
+  transform: translateX(-50%);
+  transition: 0.5s;
+}
+
+.btn-efeito:hover i::after {
+  width: 20px;
+  left: 80%;
+}
+
+/* BENEFITS */
+.benefits {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+  
+  background: linear-gradient(145deg, #e1c109, #836739);
+  border-radius: 30px;
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.5s ease;
+  z-index: 1;
+}
+
+/* BORDA ANIMADA */
+.benefit-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(90deg, #4c3c21, #c1a231c6, #714705db);
+  border-radius: 30px;
+  opacity: 0;
+  transition: 0.5s;
+  z-index: -1;
+}
+
+/* HOVER */
+.benefit-card:hover::before {
+  opacity: 1;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #c78407;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* TEXTO */
+.benefit-card h3 {
+  color: #ffeb11ec;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.benefit-card p {
+  color: #fff;
+  font-size: 14px;
+}
+
+
+/* FORM */
+.form-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form {
+    background: #836739;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+
+.form input {
+  padding: 12px 0;
+  margin-top: 4px;
+  outline: none;
+  display: flex;
+  align-items: center;
+  
+}
+
+.form input:focus {
+  border-color: #fedb17;
+  box-shadow: 0 5px 8px rgba(245, 234, 31, 0.3),
+    0 10px 20px rgba(242, 224, 21, 0.993),
+    0 15px 40px rgba(187, 220, 19, 0.15),
+    0 20px 60px rgba(200, 123, 47, 0.1);
+  }
+
+
+.form button {
+    padding: 10px;
+    border: none;
+    background: #e1c109;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background: #966202;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #3b2a1a;
+    color: #fff;
+}
+
+.footer img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+ a {
+    
+    color: #fff;
+    font-size: 25px;
+    margin: 10px 10px;
+    transition: 0.3s;
+}
+
+ a:hover {
+    color: #e1c109;
+    transform: scale(1.2);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .benefits {
+        flex-direction: column;
+        align-items: center;
+    }
+}
